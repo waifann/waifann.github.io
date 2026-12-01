@@ -1,6 +1,8 @@
 # 1. Find the authoritative nameservers
 dig NS github.io +short
 
+dig A yourdomain.com +short
+
 # 2. Check that each nameserver has an AAAA record
 dig AAAA <nameserver-from-step-1> +short
 
